@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "nome": "Testefg",
+    "email": "pedr00tur1@gmail.com",
+    "senha": "$2b$10$aPEi6gaaEb1Xlibq8uZt/eeHgEe23Q89vhzXUqUj.F3BSnAJlEE72",
+    "role": "admin"
+  }
+]
